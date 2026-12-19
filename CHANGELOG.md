@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Explore installed and loaded models, GPU utilization, temperature and inference activity.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
