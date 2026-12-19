@@ -2,7 +2,7 @@
 <iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
     <iq:application id="1abfd3c5ea8e5346ae5f385c13836da5" type="watch-app"
         name="@Strings.AppName" entry="LabApp" launcherIcon="@Drawables.LauncherIcon"
-        minApiLevel="6.0.3" version="0.1.0">
+        minApiLevel="6.0.3" version="0.2.0">
         <iq:products><iq:product id="fr170"/><iq:product id="fr170m"/></iq:products>
         <iq:permissions><iq:uses-permission id="Communications"/><iq:uses-permission id="Background"/></iq:permissions>
         <iq:languages><iq:language>eng</iq:language></iq:languages>
